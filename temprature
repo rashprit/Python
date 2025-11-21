@@ -1,0 +1,8 @@
+try:
+    C = float(input("Enter the temperature in Celsius: "))
+    F = (C * 9/5) + 32
+    print("Temperature in Fahrenheit:", F)
+
+except ValueError:
+    print("Invalid input! Please enter a numeric value.")
+
